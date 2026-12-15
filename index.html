@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Mohamed Amine - BTS SIO SISR</title>
+    <title>Mohamed Amine Harouach | Portfolio BTS SIO SISR</title>
+    <meta name="description" content="Portfolio de Mohamed Amine Harouach, étudiant en BTS SIO option SISR. Recherche un stage en systèmes et réseaux de 5 semaines à partir du 11 janvier 2027, en Haute-Savoie.">
+    <meta property="og:title" content="Mohamed Amine Harouach | Portfolio BTS SIO SISR">
+    <meta property="og:description" content="Systèmes, réseaux et infrastructure IT. Recherche un stage de 5 semaines à partir du 11 janvier 2027.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://harouach.github.io/Portfolio/">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230a0a0a'/><rect x='4' y='24' width='24' height='4' fill='%23ff0000'/><text x='16' y='20' font-family='Arial' font-weight='bold' font-size='16' fill='white' text-anchor='middle'>MH</text></svg>">
     <link rel="stylesheet" href="style.css">
     <script>
         (function () {
@@ -19,8 +25,9 @@
 
     <header>
         <nav>
-            <div class="logo">PORTFOLIO Amine<span>_</span></div>
-            <ul>
+            <a href="#accueil" class="logo">M.A. HAROUACH<span>_</span></a>
+            <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+            <ul id="nav-links">
                 <li><a href="#accueil">ACCUEIL</a></li>
                 <li><a href="#presentation">QUI SUIS-JE ?</a></li>
                 <li><a href="#competences">COMPÉTENCES</a></li>
@@ -37,27 +44,31 @@
     <main>
         <section id="accueil" class="hero">
             <div class="hero-content">
+                <p class="hero-name">Mohamed Amine HAROUACH</p>
                 <h1>SYSTÈMES & RÉSEAUX</h1>
-                <p class="subtitle">BTS SIO SISR - Lycée Saint-Michel Annecy</p>
+                <p class="subtitle">BTS SIO option SISR · Lycée Saint-Michel, Annecy</p>
                 <div class="line"></div>
-                <p class="hero-desc">Infrastructure · Réseaux · Développement Web · IoT</p>
+                <p class="hero-desc">Infrastructure · Réseaux · Serveurs · IoT</p>
+                <p class="hero-stage">Recherche un stage de 5 semaines à partir du 11 janvier 2027 · Haute-Savoie</p>
+                <div class="hero-btns">
+                    <a href="CV_Mohamed_Amine_Harouach.pdf" class="btn-futur" target="_blank">VOIR MON CV</a>
+                    <a href="#contact" class="btn-futur ghost">ME CONTACTER</a>
+                </div>
             </div>
         </section>
 
         <section id="presentation">
             <h2><span class="red-dot"></span> QUI SUIS-JE ?</h2>
             <div class="content-box">
-                <p>Actuellement en <strong>BTS SIO</strong> option <strong>SISR</strong> au lycée Saint-Michel Annecy.</p>
-                <p>Titulaire d'un <strong>Bac STI2D option SIN</strong> au Lycée de L'Albanais Rumilly.</p>
+                <p>Je m'appelle Mohamed Amine, j'ai 19 ans et j'habite à Rumilly. Je suis en 2e année de <strong>BTS SIO</strong> option <strong>SISR</strong> au lycée Saint-Michel d'Annecy, après un <strong>Bac STI2D option SIN</strong> au lycée de l'Albanais à Rumilly.</p>
 
-                <p>Passionné par l'informatique depuis mon plus jeune âge, j'ai grandi entouré par cette passion,
-                    notamment grâce à mon beau-frère qui m'a initié dès l'enfance.
-                    En parallèle, le football, pratiqué pendant 10 ans en club, et la mécanique occupent une place essentielle dans ma vie.
-                    Le sport et la technologie forment mon équilibre et nourrissent mon ambition de toujours progresser.</p>
+                <p>L'informatique me passionne depuis l'enfance : c'est mon beau-frère qui m'y a initié.
+                    Pendant mon stage de 1re année, j'ai mis en production un système de géolocalisation pour une flotte de véhicules : un serveur Linux, Docker, un pare-feu et un vrai client.
+                    À côté, je joue au football en club depuis 10 ans et j'aime la mécanique automobile.</p>
 
-                <p>Mon objectif est de devenir <strong>Administrateur Systèmes & Réseaux</strong> en mettant à profit ma rigueur, ma logique et mon autonomie.</p>
+                <p>Mon objectif est de devenir <strong>administrateur systèmes et réseaux</strong>. Pour mon stage de 2e année, je cherche à découvrir l'infrastructure informatique d'une entreprise : support aux utilisateurs, réseau, serveurs et sécurité.</p>
 
-                <a href="CV.pdf.pdf" class="btn-futur" download>TÉLÉCHARGER MON CV</a>
+                <a href="CV_Mohamed_Amine_Harouach.pdf" class="btn-futur" download>TÉLÉCHARGER MON CV</a>
             </div>
         </section>
 
@@ -99,7 +110,7 @@
                         <li>Recommandations de l'ANSSI.</li>
                         <li>Cloisonnement réseau et accès.</li>
                         <li>Application des normes RGPD.</li>
-                        <li>Cookie banner & mentions légales.</li>
+                        <li>Bandeau cookies et mentions légales.</li>
                     </ul>
                 </div>
                 <div class="skill-card">
@@ -153,15 +164,31 @@
 
             <div class="project-box">
                 <div class="project-header">
+                    <h3>Géolocalisation de flotte — Traceur Teltonika FMC130</h3>
+                    <span class="tag">STAGE BTS SIO · 2026</span> <span class="tag">MF TRANSPORT</span> <span class="tag">INFRA & IOT</span>
+                </div>
+                <p>Mise en production d'un système de géolocalisation en temps réel pour la flotte de véhicules de <strong>MF Transport</strong>, du traceur dans le véhicule jusqu'au serveur et à la carte.</p>
+                <ul>
+                    <li>Configuration du traceur Teltonika FMC130 avec une SIM IoT Simbase : paramétrage de l'APN et transmission en Codec 8 sur TCP.</li>
+                    <li>Déploiement de Traccar avec Docker, PostgreSQL 15 et Nginx sur un VPS Ubuntu chez Hetzner.</li>
+                    <li>Configuration du pare-feu UFW, ouverture des ports et diagnostic des flux avec tcpdump.</li>
+                    <li>Résolution de 6 problèmes techniques (volumes Docker, APN, TLS, protocole du port, type d'ACK, fix GPS en intérieur).</li>
+                    <li><strong>705 positions GPS enregistrées en production.</strong></li>
+                </ul>
+                <p class="tech-stack">Outils : Teltonika Configurator, Ubuntu Server, Docker, SSH, UFW, tcpdump, Traccar, PostgreSQL, Nginx.</p>
+            </div>
+
+            <div class="project-box">
+                <div class="project-header">
                     <h3>Site Vitrine Wakti Studio</h3>
-                    <span class="tag">STAGE BTS SIO</span> <span class="tag">WAKTI STUDIO</span> <span class="tag">HTML/CSS/JS</span>
+                    <span class="tag">STAGE BTS SIO · 2026</span> <span class="tag">WAKTI STUDIO</span> <span class="tag">HTML/CSS/JS</span>
                 </div>
                 <p>Conception et développement complet du site vitrine de l'agence <strong>Wakti Studio</strong> (Viry, Haute-Savoie). Site 9 pages, bilingue FR/EN, conforme RGPD, déployé en production.</p>
                 <ul>
                     <li>9 pages : accueil, transport, events, studio, sur-mesure, wakti, contact, mentions légales, confidentialité.</li>
                     <li>Système d'internationalisation FR/EN avec 376 clés de traduction (i18n.js).</li>
                     <li>Formulaire de contact intégré via Web3Forms.</li>
-                    <li>Cookie banner RGPD conforme.</li>
+                    <li>Bandeau cookies conforme au RGPD.</li>
                     <li>Déploiement automatique via Vercel (CI/CD GitHub).</li>
                 </ul>
                 <p class="tech-stack">Outils : HTML5, CSS3, JavaScript vanilla, Git, GitHub, Vercel.</p>
@@ -170,25 +197,11 @@
 
             <div class="project-box">
                 <div class="project-header">
-                    <h3>Infrastructure GPS/OBD — Tracker Teltonika FMC130</h3>
-                    <span class="tag">STAGE BTS SIO</span> <span class="tag">MF TRANSPORT</span> <span class="tag">IOT</span>
+                    <h3>Automatisation d'un vidéobooth 360</h3>
+                    <span class="tag">PROJET DE BAC · 2025</span> <span class="tag">CF EVENTS</span>
                 </div>
-                <p>Déploiement d'un système de géolocalisation en temps réel pour la flotte de véhicules de <strong>MF Transport</strong>. Configuration complète du tracker jusqu'à la supervision sur carte.</p>
-                <ul>
-                    <li>Configuration du tracker Teltonika FMC130 (IMEI : 864275079390210) avec SIM Simbase.</li>
-                    <li>Déploiement du serveur Traccar sur VPS Hetzner via Docker (Traccar + PostgreSQL + Nginx).</li>
-                    <li>Configuration pare-feu UFW, ouverture des ports réseau, diagnostic tcpdump.</li>
-                    <li>Dispositif GPS-001 opérationnel en temps réel — 705 enregistrements confirmés.</li>
-                </ul>
-                <p class="tech-stack">Outils : Teltonika Configurator, Docker, Linux, SSH, Traccar, PostgreSQL, Nginx.</p>
-            </div>
-
-            <div class="project-box">
-                <div class="project-header">
-                    <h3>Automatisation d'un Videobooth 360</h3>
-                    <span class="tag">BAC STI2D SIN</span> <span class="tag">CF EVENTS</span>
-                </div>
-                <p>Optimisation d'une machine événementielle pour la rendre totalement autonome, supprimant le besoin d'un opérateur permanent.</p>
+                <p>Projet de bac STI2D SIN réalisé pour <strong>CF Events</strong>, une entreprise de prestations événementielles où je suis prestataire technique depuis 2023 (installation du matériel lors des événements).</p>
+                <p>Objectif : rendre la machine vidéobooth 360 autonome, pour qu'elle fonctionne sans opérateur en permanence.</p>
                 <p class="tech-stack">Outils : Électronique embarquée, Capteurs, Scripting.</p>
             </div>
 
@@ -204,6 +217,21 @@
                     <li>Mise en place de redirections forcées HTTP vers HTTPS.</li>
                 </ul>
                 <p class="tech-stack">Outils : VMware Fusion, Linux Ubuntu, Apache2, OpenSSL.</p>
+                <a href="tp_architecture_client_serveur_Mohamed.pdf" target="_blank" class="btn-futur small">LIRE LE COMPTE RENDU →</a>
+            </div>
+
+            <div class="project-box">
+                <div class="project-header">
+                    <h3>Projet AP Eco-Mobil — Infrastructure réseau</h3>
+                    <span class="tag">BTS SIO SISR · 2026</span> <span class="tag">PROJET EN ÉQUIPE</span>
+                </div>
+                <p>Dans le projet d'équipe Eco-Mobil, je suis responsable de la partie infrastructure réseau.</p>
+                <ul>
+                    <li>Conception du schéma d'infrastructure réseau.</li>
+                    <li>Plan de routage entre les sites.</li>
+                    <li>Mise en place des règles de pare-feu.</li>
+                </ul>
+                <p class="tech-stack">Outils : Cisco Packet Tracer, routage, pare-feux.</p>
             </div>
 
             <div class="project-box">
@@ -282,6 +310,23 @@
     <script src="background.js"></script>
 
     <script>
+        (function () {
+            var menuBtn = document.getElementById('menu-toggle');
+            var links = document.getElementById('nav-links');
+            menuBtn.addEventListener('click', function () {
+                var open = links.classList.toggle('open');
+                menuBtn.setAttribute('aria-expanded', open);
+                menuBtn.textContent = open ? '✕' : '☰';
+            });
+            links.querySelectorAll('a').forEach(function (a) {
+                a.addEventListener('click', function () {
+                    links.classList.remove('open');
+                    menuBtn.setAttribute('aria-expanded', false);
+                    menuBtn.textContent = '☰';
+                });
+            });
+        })();
+
         (function () {
             var btn = document.getElementById('theme-toggle');
             var root = document.documentElement;
